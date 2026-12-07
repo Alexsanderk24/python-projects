@@ -25,13 +25,13 @@ def register():
     print("NAME:",user_data['user2']['name'],"CITY :",user_data['user2']['city'],"AGE:",user_data['user2']['age'])
 
 
-def forgot_pass(log_name,log_pass):
+def forgot_pass(log_name,new_pass):
     name=input("re enter your name to reset password")
     if name ==user_data['user1']['name']:
         new_password=int(input("enter your new password"))
         user_data['user1']['password']=new_password
-        user_info(log_name,log_pass)
-        exit()
+        login(log_name,new_password)
+
         
         
 
