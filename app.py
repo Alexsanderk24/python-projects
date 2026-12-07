@@ -11,7 +11,6 @@ def user_info(log_name,log_pass):
 def login(log_name,log_pass):
     if log_name==user_data['user1']['name'] and log_pass==user_data['user1']['password']:
         user_info(log_name,log_pass)
-        print("WELCOME TO THE DASHBOARD" )
     elif log_name==user_data['user1']['name'] and log_pass!=user_data['user1']['password']:
         forgot_pass(log_name,log_pass)
     else:
@@ -49,9 +48,12 @@ def main():
         register()
         log_name=input("enter login_name")
         log_pass=int(input("enter your password"))
-        user_info()
+        user_info(log_name,log_pass)
+        print("WELCOME TO THE DASHBOARD" )
             
     else:
+        log_name=input("enter login_name")
+        log_pass=int(input("enter your password"))
         login(log_name,log_pass)
     
 
